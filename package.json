@@ -1,17 +1,16 @@
 {
   "name": "theia",
-  "version": "1.0.0",
-  "build_date": "15-09-2025",
+  "version": "2.0.0",
+  "build_date": "27-12-2026",
   "build_name": "ether",
   "private": "true",
-  "description": "O Projeto Theia é um plugin opcional em Ruby para o Projeto Íris, permitindo a implementação de QUALQUER funcionalidade em Ruby, incluindo o uso de ilimitadas GEMs e outros códigos da mesma programação. Isso elimina a necessidade de editar o código principal da Íris ou aprender Node.js (JavaScript) para editá-la.",
+  "description": "Plugin em Ruby para a Iris 2.0: recebe mensagens por Socket.IO e usa os recursos da Iris pela API REST.",
   "main": "start.rb",
   "scripts": {
-    "start": "ruby start.rb",
-    "install": "bundle install"
+    "start": "ruby start.rb"
   },
   "author": "KillovSky",
-  "documentation": "https://github.com/KillovSky/Theia/wiki",
+  "documentation": "https://github.com/KillovSky/Theia/tree/main/docs",
   "homepage": "https://github.com/KillovSky/Theia",
   "repository": {
     "type": "git",
@@ -39,6 +38,6 @@
   ],
   "devDependencies": {},
   "directories": {
-    "src": "src"
+    "doc": "docs"
   }
 }
